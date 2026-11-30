@@ -90,7 +90,7 @@ jobs:
       # Pinned rather than leaning on the runner image's system Ruby: the two drift-gate scripts
       # below decide whether this PR can merge, so the interpreter they run on should not change
       # under us when the image rolls.
-      - uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1
+      - uses: ruby/setup-ruby@be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18 # v1
         with:
           ruby-version: '3.2'
 
