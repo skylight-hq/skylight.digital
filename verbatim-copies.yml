@@ -51,28 +51,28 @@ copies:
   # — the one edit that would buy silence from brand-pack-freshness.yml — fails here instead.
   - path: _data/brand/brand-narrative.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/brand-narrative.yml
-    sha256: b9811da572fb65994610111e6afb33f77a8e9af07398a740c4b0415a4e63d3d7
+    sha256: 2e1b686ef4bdd91544b613cfe8a215169d750d6729ad058dd41fa3f7b9b6344f
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/colors.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/colors.yml
-    sha256: c4874752de88ee7f10fb14a4c64a478ca4a36a39e8b80f1fd0465deff0af9fe0
+    sha256: bb33d0e05162d529a5a2c2043a4d3108a60d96e691153617cada507ccb75be1b
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/customer-brand-rules.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/customer-brand-rules.yml
-    sha256: 8dd316a5cf8868655bfced6f52e3380958c3586bd81bbb3f40e0c03b89d54642
+    sha256: 5164f1a6ee1333c4d5c2cf0e9859d2e4b389e6c27f03d8773ef4b8497a068d14
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/emoji-vocabulary.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/emoji-vocabulary.yml
-    sha256: fbdb90d2211e7c56275341a53602be5abbce8b45049ad6ef74696cfa177860ce
+    sha256: ee1567dc81fd6128fc53e43d1bbabd204ac023c412df33208def6d52a0568add
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim. This is the file HUB-A-170
@@ -81,56 +81,56 @@ copies:
 
   - path: _data/brand/icons.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/icons.yml
-    sha256: cde354e478e54bf8fe51c22385f1db8aded7518d2fef6d6259cd345778d295a0
+    sha256: 9a1d739a6f9017fde8983bf8feeca6622af311fcd782d04fc72048cd559011f9
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/illustration.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/illustration.yml
-    sha256: 8b50d02a1964960f24bea7b1309829edf6b905663a4bd9a9c1338ba287d8bc43
+    sha256: dafb54e4aa3c67315fda99521581bbd3b1d6cf64031c78379664534bce47bf69
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/imagery.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/imagery.yml
-    sha256: d7a8e3d18c3d431769ac376f4b2e0fb70dd94fc8d4a90df974895a89b0d8b186
+    sha256: 9bf1dc08adb37af8a56ee754f46b694372bb3c71b6fe683569a2b8117ad9c8b2
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/logo-rules.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/logo-rules.yml
-    sha256: b684a7970783c3a03d48cb3db4fbaf8a434719db26a4a55d7a5ec8ea25517e6c
+    sha256: f5455cf8f5c3df3fb0a881fde6b3355664833b8840c917b362fbc01810438a26
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/outreach.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/outreach.yml
-    sha256: af7ddb6bb6aa09a9083855ffc0074a8d2e2b727958f9942d0c25485a2ba894e9
+    sha256: bf7df56b055954e7160080aa23c3c78b22563d6c90088125629e66ed8402e9d9
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/templates.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/templates.yml
-    sha256: 2518901b87ff471bb02e0fa1206f482511ee4d05f125e093203bad272ccb07f7
+    sha256: 88b1dcb1dbbe6f4c4c4f0200b7719188082eb89f31e1e21ae9afd6f87711135d
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/typography.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/typography.yml
-    sha256: 90c374cea465d34671fe32008ebc80a85c49b6848e05dae81873f498acd6e350
+    sha256: 8b8cc944bc471189b8d2c153df467d50d6bf04078e5fee286f68fdd057a686eb
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
 
   - path: _data/brand/voice-tone.yml
     source: skylight-hub/plugins/skylight-brand-pack/config/voice-tone.yml
-    sha256: 67022ff4c87abd24beb84a1fd55321cdbb0b237892a6729916e50686052189ea
+    sha256: aae6109ce7cde2845077f457712815d944810c97b7b15a5249431669d944e9fc
     divergence: >-
       Mirror, not a byte copy: sync-brand-pack.yml prepends an 8-line provenance header and a `---`
       separator. Everything below the separator is the hub file verbatim.
