@@ -6,9 +6,8 @@
 # Set ASSET_MANIFEST_STRICT=0 to bypass for local WIP. Self-skips when the
 # validator isn't present (repo not yet bootstrapped for the asset registry).
 #
-# This is the asset-manifest portion of the skylight-hub hooks canon. This
-# repo intentionally omits the hub's author-identity guard (it has many
-# contributors, so an allowlist isn't appropriate here).
+# There is no author-identity guard: this repo has many contributors, so it
+# keeps no list of allowed authors.
 #
 # Install per-clone via `scripts/install-hooks.sh` (or copy to
 # .git/hooks/pre-commit + chmod +x).

@@ -8,8 +8,7 @@
 # copies. Skips docs + data files (README.md, *.txt, dotfiles) — only
 # executable hook scripts get installed.
 #
-# Copied from skylight-hub canon; this repo carries only the asset-manifest
-# pre-commit check (no author-identity guard). See scripts/hooks/README.md.
+# The only hook is the asset-manifest pre-commit check. See scripts/hooks/README.md.
 
 set -e
 

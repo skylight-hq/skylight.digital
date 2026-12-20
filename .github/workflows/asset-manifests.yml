@@ -1,7 +1,6 @@
-# Federation asset registry — per-repo manifest validation (Phase C).
-# Mirrors skylight-hub's validate-asset-manifests job. Validates every
-# asset manifest in this repo against the canon schema + vocab copied from
-# the hub (standards/asset-*.yml). See standards/asset-manifests via the hub.
+# Validates every asset manifest in this repo (img/*/assets-manifest.yml), which records each
+# picture's rights and alt text, against the schema and vocabulary in standards/asset-*.yml.
+# All of it is this repo's own.
 name: Asset manifests
 
 on:
@@ -31,5 +30,5 @@ jobs:
         with:
           ruby-version: '3.2'
       - name: Validate every asset manifest in the repo
-        # Strict (Phase F.5 — warnings block too, now the registry is bootstrapped + clean).
+        # Strict: warnings block too.
         run: ruby scripts/check_asset_manifests.rb --warn-as-error

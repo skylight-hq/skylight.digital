@@ -1,9 +1,7 @@
 name: AI call-site registry
 
 # Every file in this repo that sends content to Claude has a row in ai-call-sites.yml saying what its
-# prompts carry (skylight-hub standards/context-boundary.md, "Three checkpoints"). The check is a
-# verbatim copy of skylight-hub/scripts/check_ai_call_sites.rb; this workflow is the spoke CI kit's
-# (skylight-hub/templates/spoke-ci/ai-call-sites.yml). Copy both unchanged; the registry is this repo's own.
+# prompts carry. The check and the registry are this repo's own.
 
 on:
   # Unfiltered on purpose: a required check must run on every PR, and a paths: filter would leave

@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# AI call-site registry gate (standards/context-boundary.md, "Three checkpoints").
+# AI call-site registry gate.
 #
 # Fails when a code file sends content to Claude and the repo's ai-call-sites.yml has no row for it,
 # so "what does this feature put in a prompt?" is a question every PR that adds one has to answer.
@@ -12,9 +12,7 @@
 #   ruby scripts/check_ai_call_sites.rb              # gate (CI)
 #   ruby scripts/check_ai_call_sites.rb --root DIR   # check another tree (the tests use this)
 #
-# THIS SCRIPT IS A VERBATIM FEDERATION COPY in every repo but the hub. Canonical source:
-# skylight-hub/scripts/check_ai_call_sites.rb. A spoke copies it (not its test) with the registry
-# template (skylight-hub/templates/repo-common/ai-call-sites.yml) and lists it in verbatim-copies.yml.
+# This copy is the repo's own: edit it here.
 #
 # What counts as a call: the Anthropic API host, an Anthropic SDK or Agent SDK, an AI framework's
 # Claude binding, a Claude GitHub Action, the headless CLI, a Claude model id on Bedrock or Vertex, or

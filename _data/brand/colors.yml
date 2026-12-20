@@ -1,34 +1,16 @@
-# This file is a mirror of skylight-hub/plugins/skylight-brand-pack/config/colors.yml.
-# Synced via .github/workflows/sync-brand-pack.yml.
-# Do not edit by hand — edits get clobbered on next sync.
-# source_repo: skylight-hq/skylight-hub
-# source_path: plugins/skylight-brand-pack/config/colors.yml
-# source_branch: main
-# source_sha: d92e2221177901b94d326b233b49de73c6eb30b8
-# synced_at: 2026-11-29T05:02:20Z
+# Brand data for this site, kept here. Nothing copies it in from another repo, so edit it here by pull request.
+# README.md in this folder says what to check first.
 ---
 # Skylight brand colors — canonical data.
 #
-# Mirrors skylight.digital/_data/color.yml. The website's brand-identity
-# page (pages/company/brand/identity/colors.md) already renders from
-# its local copy of this data; this file is the federation-wide canon
-# that channel-writer plugins, linters, and the eventual MCP server
-# consume.
-#
-# Sync convention: vendored copy. See `meta.source_*` below. The
-# website's local copy may lag this file briefly during a brand
-# update — Phase 7 of the brand-guidelines migration plan (in
-# follow-up) wires up a periodic PR-based sync workflow.
+# The brand pages pages/company/brand/identity/colors.md and
+# pages/company/brand/illustration/visual_style.md render from this file.
 #
 # Color meanings sourced from skylight.digital/pages/company/brand/
 # identity/colors.md and the Skylight Brand Guidelines (Version 5).
 
-# PROVENANCE, NOT A LIVE SOURCE. The `source_*` keys below record where this data was first
-# extracted from on 2026-05-23; nothing fetches them, and the direction of truth has since
-# reversed — this file is the federation's canon and the website vendors it (skylight-web's
-# `check:brand` holds its tokens/color.json against this pack). They are deliberately NOT
-# repointed at skylight-web by WEB-A-067: repointing them would assert a sync that does not
-# exist, and the repo they name stays readable after WEB-A-066 archives it.
+# The `source_*` keys below record where this data was first extracted from, on 2026-05-23.
+# Nothing fetches them.
 meta:
   schema_version: 1
   source_repo: skylight-hq/skylight.digital
