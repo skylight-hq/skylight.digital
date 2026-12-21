@@ -9,11 +9,19 @@ The site is built with the [Twitter Bootstrap front-end framework](http://getboo
 ## How changes reach the live site
 
 - **Every merge to `master` rebuilds and redeploys the live site.** The `Deploy Jekyll site to Pages` workflow (`.github/workflows/main.yml`) runs on every push to `master`, whatever the change, and runs Lighthouse on the built pages.
-- **Pull requests are checked before merge:** the site must build with no Liquid warnings or errors (`pr-build.yml`), and the secret scan runs on every pull request. Asset manifests and case studies have their own checks when those files change.
-- **A weekly pull request syncs the brand pack.** Every Monday, `sync-brand-pack.yml` opens or updates a pull request that copies the brand pack's data from skylight-hub into `_data/brand/`. The brand pages read some of those files, so review what changes before merging.
+- **Pull requests are checked before merge:** the site must build with no Liquid warnings or errors (`pr-build.yml`), the data the pages name must exist (`site-data.yml`), and the secret scan runs on every pull request. Asset manifests are checked when they change. Nothing checks case studies automatically: compare their `practices:` and `technologies:` values with `_data/practices.yml` and `_data/technologies.yml` in review.
+- **Brand changes are made here, by hand, until the rebuilt site replaces this one.** The brand pages read `_data/brand/`, and nothing updates those files from another repo. `_data/brand/README.md` has the steps.
 - **Files Jekyll doesn't publish** are listed under `exclude:` in `_config.yml` (this README, `CONTRIBUTING.md`, `scripts/`, `standards/` and others). A change to only those files still redeploys the site, but no page changes.
 
 Open work and what's held on purpose are in [the status issue](https://github.com/skylight-hq/skylight.digital/issues/639).
+
+### Data the pages read
+
+These files came from outside this repo. Nothing updates them or checks them against their source, so change them by hand:
+
+- `_data/upstream/`: benefit figures, company facts and career pathways. `scripts/check_site_data.rb` checks that the pages and these files agree with each other.
+- `_includes/vendored/sbir-sttr-procurement-guide.html` and `_data/sbir_sttr_guide.json`: the procurement guide's text and facts. The downloadable PDF says the same, so change both or neither.
+- `img/brand/identity/assets/brand-pack.zip`: the brand pack download.
 
 ## Where work is tracked
 

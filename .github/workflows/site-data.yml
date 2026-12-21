@@ -1,0 +1,29 @@
+# The pages render benefit figures, company facts, the roster and the career pathways from data files. Liquid prints
+# nothing, with no error, when a page asks for data that isn't there, so this checks that each one a page names exists.
+# It reads this repo only.
+name: Site data
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-data-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  site-data:
+    name: Pages render site data that exists
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ruby/setup-ruby@be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18 # v1
+        with:
+          ruby-version: '3.2'
+      - name: Pages render site data that exists
+        run: ruby scripts/check_site_data.rb

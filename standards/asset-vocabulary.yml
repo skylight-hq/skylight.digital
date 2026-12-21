@@ -5,10 +5,8 @@
 # reference these lists; the validator (scripts/check_asset_manifests.rb)
 # enforces compliance.
 #
-# Vocab evolves through hub PRs:
-#   1. Open PR adding a new entry here with rationale in the PR description
-#   2. Linter rule lands the new entry in any per-repo manifest using it
-#   3. Aggregator picks up the change on next run
+# To add a value, add it here in the pull request that first uses it, with the
+# reason in the description.
 #
 # Source proposal: plans/active/federation-asset-registry.md
 # Source migration: migrations/federation-asset-registry-bootstrap.md

@@ -1,9 +1,8 @@
 # Canonical technology taxonomy for case studies.
 #
 # Source of truth for `technologies:` values in `_projects/*.md` frontmatter.
-# The website-case-study-linter (in skylight-hub) validates that every
-# `technologies:` value either matches a canonical `display_name` here or
-# matches one of an entry's `aliases:`.
+# Every `technologies:` value should match a canonical `display_name` here or one
+# of an entry's `aliases:`. No check enforces it, so review it by eye.
 #
 # Conventions:
 #   - Atomic, not composite. "JavaScript / React / TypeScript" is three entries.
