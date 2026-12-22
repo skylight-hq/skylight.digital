@@ -1,11 +1,5 @@
-# This file is a mirror of skylight-hub/plugins/skylight-brand-pack/config/brand-narrative.yml.
-# Synced via .github/workflows/sync-brand-pack.yml.
-# Do not edit by hand — edits get clobbered on next sync.
-# source_repo: skylight-hq/skylight-hub
-# source_path: plugins/skylight-brand-pack/config/brand-narrative.yml
-# source_branch: main
-# source_sha: 488c8db878ae6d511f6505645130b6cbfa85dfea
-# synced_at: 2026-11-16T14:15:01Z
+# Brand data for this site, kept here. Nothing copies it in from another repo, so edit it here by pull request.
+# README.md in this folder says what to check first.
 ---
 # Skylight brand narrative — canonical data.
 #
@@ -14,7 +8,7 @@
 # brand_narrative.md) faithfully mirrors that PDF.
 #
 # Fields marked "PDF-canon" carry prose lifted verbatim from the PDF/page;
-# do not paraphrase on sync. Fields marked "internal-extension" are
+# do not paraphrase. Fields marked "internal-extension" are
 # Skylight-derived for channel-writer convenience and are NOT in the PDF —
 # treat as editorial, not as canon.
 
