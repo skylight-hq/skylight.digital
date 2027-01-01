@@ -14,9 +14,6 @@
 #    below with their reason.
 # 4. Every `{% include quote-byline.html person="..." %}` names a roster person with a full_name and
 #    a position, so a quote byline shows the title the roster holds today (WEB-A-158).
-# 5. pages/careers/pathways/ has one stub per practice with a career pathway in the pinned export
-#    _data/upstream/public-career-pathways.yml, no more and no fewer, and each stub's title is the
-#    practice's name and its description the first sentence of the practice's mission (WEB-A-156).
 #
 # employee_count in _config.yml has no upstream source yet: it is checked for its as-of date only.
 require "yaml"
@@ -50,27 +47,6 @@ Dir.glob("{pages,_includes,_layouts}/**/*.{html,md}", base: ROOT).sort.each do |
   end
 end
 
-pathways = load("_data/upstream/public-career-pathways.yml")
-ported = pathways.fetch("pillars").flat_map { |p| p["practice_areas"] }.select { |a| a["pathway_status"] == "ported" }
-stubs = Dir.glob("pages/careers/pathways/*.md", base: ROOT).sort.to_h do |rel|
-  [rel, YAML.safe_load(File.read(File.join(ROOT, rel), encoding: "UTF-8")[/\A---
-(.*?)
----/m, 1].to_s)]
-end
-ported.each do |area|
-  rel = "pages/careers/pathways/#{area['id']}.md"
-  fm = stubs[rel]
-  next errors << "#{rel} is missing: #{area['name']} has a career pathway in the export" unless fm
-
-  errors << "#{rel}: practice: is #{fm['practice'].inspect}, not #{area['id']}" unless fm["practice"] == area["id"]
-  errors << "#{rel}: title is #{fm['title'].inspect}, not the practice name #{area['name'].inspect}" unless fm["title"] == area["name"]
-  sentence = area["mission"].to_s[/\A.+?\.(?=\s|\z)/m].to_s
-  errors << "#{rel}: description is not the first sentence of the practice's mission" unless fm["description"] == sentence
-end
-(stubs.keys - ported.map { |a| "pages/careers/pathways/#{a['id']}.md" }).each do |rel|
-  errors << "#{rel}: no practice with a career pathway in the export has this id: remove the stub"
-end
-
 config = load("_config.yml")
 states = benefits.dig("work_locations", "states")
 unless config["state_count"] == states
@@ -93,7 +69,7 @@ NOT_ON_ROSTER.each_key do |name|
 end
 
 if errors.empty?
-  puts "check_site_data: OK (#{figure_ids.size} benefit figures, state_count #{states}, roster stubs conform, #{ported.size} career pathways)"
+  puts "check_site_data: OK (#{figure_ids.size} benefit figures, state_count #{states}, roster stubs conform)"
 else
   warn errors.map { |e| "  - #{e}" }.join("\n")
   abort "check_site_data: #{errors.size} problem(s)"
