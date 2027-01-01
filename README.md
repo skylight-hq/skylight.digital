@@ -19,7 +19,7 @@ Open work and what's held on purpose are in [the status issue](https://github.co
 
 These files came from outside this repo. Nothing updates them or checks them against their source, so change them by hand:
 
-- `_data/upstream/`: benefit figures, company facts and career pathways. `scripts/check_site_data.rb` checks that the pages and these files agree with each other.
+- `_data/upstream/`: benefit figures and company facts. `scripts/check_site_data.rb` checks that the pages and these files agree with each other.
 - `_includes/vendored/sbir-sttr-procurement-guide.html` and `_data/sbir_sttr_guide.json`: the procurement guide's text and facts. The downloadable PDF says the same, so change both or neither.
 - `img/brand/identity/assets/brand-pack.zip`: the brand pack download.
 

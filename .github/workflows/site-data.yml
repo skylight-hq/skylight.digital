@@ -1,4 +1,4 @@
-# The pages render benefit figures, company facts, the roster and the career pathways from data files. Liquid prints
+# The pages render benefit figures, company facts and the roster from data files. Liquid prints
 # nothing, with no error, when a page asks for data that isn't there, so this checks that each one a page names exists.
 # It reads this repo only.
 name: Site data
